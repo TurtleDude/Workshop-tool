@@ -115,6 +115,9 @@ These are honest notes, not excuses. / 如实列出，不找借口。
 
 All design decisions, testing and verification by TurtleDude.
 
+<img width="411" height="346" alt="image" src="https://github.com/user-attachments/assets/4d5814a8-7725-4d3e-b650-31efea55d724" />
+
+
 ## License
 
 MIT © 2026 TurtleDude
