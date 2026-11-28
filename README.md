@@ -10,6 +10,18 @@
 
 ---
 
+## A note from the author / 作者的话
+
+This is **probably the only release**. It should be bug-free by now :) If you do find one, feel free to open an issue — but no promises on a v2.
+
+**大概只会有这一个版本了，应该没有 bug 了 :）** 真碰上什么奇怪的问题欢迎开 issue，不过不保证还会有下一个版本。
+
+> One small tip: I suggest making a `.bat` file as a fake shortcut, so you don't have to type commands every time. I'll ship one in the releases.
+>
+> 顺手提一句：我建议搞个 `.bat` 文件做个伪快捷方式，这样就不用每次输代码了 awa。我会把它放进发行里。
+
+---
+
 ## Who made this / 关于作者
 
 Made by **TurtleDude** — a **junior high student (Grade 9)**.
@@ -55,6 +67,10 @@ python gmod_extract.py --lang en <file> -o <out>   # English output
 
 No `pip install`. Ever. / 不需要 `pip install`，一次都不用。
 
+If you don't want to type those commands, grab the `.bat` from the Releases page and double-click it.
+
+不想每次敲命令的话，去 Releases 页拿那个 `.bat`，双击就行。
+
 ---
 
 ## Changelog / 更新记录
@@ -98,8 +114,6 @@ These are honest notes, not excuses. / 如实列出，不找借口。
 - **v2.0+ — refactored with AI assistance** (Yuanbao / HY-4 flash): zero-dependency port, path picker routing, layout fixes, web-parsing fallback.
 
 All design decisions, testing and verification by TurtleDude.
-
----
 
 ## License
 
