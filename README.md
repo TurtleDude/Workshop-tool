@@ -45,7 +45,7 @@ v2.0 起部分代码在 **AI 辅助**下完成重构（元宝 / HY-4 flash）：
 | 1 | Parse a collection → all items with `publishedfileid` + `consumer_app_id` | 解析合集 → 拿到全部子项的 ID 与 AppID |
 | 2 | Parse a single item (web parsing, works when the API is blocked) | 解析单个模组（网页解析，API 被墙时也能用） |
 | 3 | Generate `download_mods.txt` for SteamCMD | 生成 SteamCMD 用的 `download_mods.txt` |
-| 4 | Unpack `.gma` / `.bin` (legacy LZMA-wrapped GMA), plus ZIP / 7z / RAR / TAR / GZ / BZ2 / XZ | 解包 `.gma` / `.bin`（旧版 LZMA 包裹的 GMA），兼支持 ZIP / 7z / RAR / TAR / GZ / BZ2 / XZ |
+| 4 | Unpack `.gma` / `.bin` (legacy LZMA-wrapped GMA), plus ZIP / TAR / GZ / BZ2 / XZ | 解包 `.gma` / `.bin`（旧版 LZMA 包裹的 GMA），兼支持 ZIP / TAR / GZ / BZ2 / XZ |
 | 5 | Bilingual UI with hot switching, settings persisted | 中英双语界面，热切换，设置自动保存 |
 | 6 | **Zero third-party dependencies** — Python standard library only | **零第三方依赖**，只用标准库 |
 
