@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# 本地设置（含代理地址与本机路径，不要上传）
+settings.json
+
+# 解包与解析输出
+out/
+out_zh/
+out_en/
+download_mods.txt
+ids.txt
+collection.json
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
