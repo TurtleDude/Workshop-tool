@@ -714,8 +714,9 @@ def build_parser() -> argparse.ArgumentParser:
   gmod_extract.bat addon.gma                      # Windows 直接把文件拖到 bat 上
 """)
     p.add_argument("paths", nargs="+", help="一个或多个 .gma/.bin 文件，或目录")
-    p.add_argument("-o", "--out",
-                   help=f"输出目录；缺省为 {DEFAULT_OUT_ROOT}（单输入时直接解到该目录，多个输入时作为父目录）")
+    p.add_argument("-o", "--out", "--output", dest="out",
+                   help=f"输出目录；缺省为 {DEFAULT_OUT_ROOT}（单输入时直接解到该目录，多个输入时作为父目录）。"
+                        "GUI 调用用的 --output 与 -o/--out 等价")
     p.add_argument("-r", "--recursive", dest="recursive", action="store_true", default=True,
                    help="目录模式递归扫描子目录（默认开启，扫所有层级）")
     p.add_argument("-R", "--no-recursive", dest="recursive", action="store_false",
