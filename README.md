@@ -12,9 +12,9 @@
 
 ## A note from the author / 作者的话
 
-This is **probably the only release**. It should be bug-free by now :) If you do find one, feel free to open an issue — but no promises on a v2.
+This is **probably the only release**. It should be bug-free by now :) If you do find one, feel free to open an issue — but no promises on a v3.
 
-**大概只会有这一个版本了，应该没有 bug 了 :）** 真碰上什么奇怪的问题欢迎开 issue，不过不保证还会有下一个版本。
+**大概只会有这一个版本了，应该没有 bug 了 :）** 真碰上什么奇怪的问题欢迎开 issue，不过不保证还会有第三个版本。
 
 > One small tip: I suggest making a `.bat` file as a fake shortcut, so you don't have to type commands every time. I'll ship one in the releases.
 >
