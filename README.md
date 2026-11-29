@@ -77,6 +77,7 @@ If you don't want to type those commands, grab the `.bat` from the Releases page
 
 | Version | What happened |
 |---|---|
+| **v114514.2** | Added --output alias so the GUI extractor works |
 | **v114514** | Bilingual UI with hot switching; settings persistence; three-tab layout restored |
 | **v2.5** | Web-parsing fallback (works around DNS poisoning); parse source switch |
 | **v2.4** | Fixed grid/pack mixing in the UI |
@@ -87,6 +88,7 @@ If you don't want to type those commands, grab the `.bat` from the Releases page
 
 | 版本 | 做了什么 |
 |---|---|
+| **v114514.2** | 补上 --output 别名，GUI 一键解包可用 |
 | **v114514** | 中英双语热切换、设置持久化、恢复三页结构 |
 | **v2.5** | 网页解析兜底（绕开 DNS 污染）、解析来源切换 |
 | **v2.4** | 修复界面 grid / pack 混用 |
